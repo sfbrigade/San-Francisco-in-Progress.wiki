@@ -4,8 +4,8 @@ The onboarding google document system is great for newbies who don't use GIT. bu
 
 here's the link to the onboarding google doc that has a lot of basic info for working on this project. . 
 [http://goo.gl/S3xVOg](http://goo.gl/S3xVOg)
-
-it has links to all our key docs.  
+---
+Also in our onboarding doc are descriptions for the most common docs and it has links to all our key docs such as team member profiles, user stories, mission statement, elevator pitches, governance philosophy, etc. .  Here's the basics.
 
 Github is used for our code repository. You can find our repo at https://github.com/jmcelroy5/SF-in-Progress 
 Email Jessica, mcelroyjessica@gmail.com, our code leader for invite.
