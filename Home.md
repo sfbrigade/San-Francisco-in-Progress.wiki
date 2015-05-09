@@ -1,6 +1,9 @@
 Welcome to the SF-in-Progress wiki!
+Here you will find information about the project, our goals, approach, and our non-code resources.
 
-The onboarding google document system is great for newbies who don't use GIT. but maybe we want something here in GIT to orient new GIT contributors.  I'm thinking the specifications document from google docs might be better here.  maybe all the docs should be here? not sure. Any thoughts. 
+***
+
+see The onboarding google document system, which is great for newbies who don't use GIT. 
 
 here's the link to the onboarding google doc that has a lot of basic info for working on this project and links to our design and business documentation. . .
 [http://goo.gl/S3xVOg](http://goo.gl/S3xVOg)
