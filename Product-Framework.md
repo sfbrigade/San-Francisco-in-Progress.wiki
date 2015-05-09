@@ -1,6 +1,149 @@
 See the google doc for a pretty looking product framework document. . .
 https://goo.gl/2ENL61
 
+<span class="c31">Product Framework</span>
+This is a filled out version of our Code for America product framework template for sponsorship document
+
+
+## Introduction. . .
+
+### <a name="h.nxdj97lu5mxs"></a><span>What’s the problem you’re solving?</span>
+
+1.  <span>There is an unmet demand for maps that promote housing construction advocacy well.  Production of maps used for advocating housing construction is currently done infrequently, inefficiently and with limited functionality because different organizations producing and using maps have to make them at great time and expense as an original map project.  </span>
+2.  <span>See our</span> <span class="c8">[problem definition document](https://docs.google.com/document/d/1S6PNEBhbBSRJF797y41WhJgjkwMb7zdMWc9pH4CksWw/edit)</span><span> for more info.</span>
+
+
+### Who's your main use case/user?
+
+1.  <span>San Francisco Housing Advocacy Coalition (SFHAC) is our primary organization-user who will be a first adopter to modify the map to suit their needs of the moment.</span>
+2.  <span>SFHAC users are our primary first adopter end-users.  </span>
+3.  <span>See our</span> <span class="c8">[personas document](https://docs.google.com/document/d/1a0fFF_st11-LdJu-T3gcy9xYWjTfU27bL8fpjnFgXVU/edit)</span><span> for more info.</span>
+
+<span></span>
+
+<span></span>
+
+### <a name="h.ferxkzqqcfzg"></a><span>What does your product do specifically? aka features</span>
+
+1.  <span>Our product is a map based website and widget that is well designed for advocacy of housing construction.</span>
+
+1.  <span>It comes preloaded with housing construction advocacy related data.</span>
+2.  <span>It’s preconfigured to meet housing construction advocacy related needs.</span>
+3.  <span>It has methods for organizing and mobilizing housing construction advocacy.</span>
+4.  <span>It supports crowdsourcing information and delegating ownership of data management to partner organizations.</span>
+5.  <span>It can be shared and branched so this data and functionality need not be re-invented.</span>
+
+1.  <span>See our</span> <span class="c8">[functional goals document](https://docs.google.com/document/d/1lflY6hfg_hX6L5dKFfTMUt2X4buhvduScoGSQsPzqT0/edit)</span><span> for more info.</span>
+
+<span></span>
+
+<span></span>
+
+### <a name="h.3kaf0wf5oylm"></a><span>How does your product benefit the user?</span>
+
+1.  <span>SFHAC as an organization-user benefits from having maps that work for them instead of having to work for their maps.</span>
+2.  <span>The public as an end-user benefits from more convenient options, social media integration, and more insightful information that they can use to achieve their goals.</span>
+3.  <span>See our</span> <span class="c8">[user story document](https://docs.google.com/document/d/1tmrax9wWRgnZHUZau6_VaK8y7DNBJ7ebk9mhQMCeD_s/edit)</span><span> for more info.</span>
+
+<span></span>
+
+<span></span>
+
+### <a name="h.i6bvwtq14yyz"></a><span>What is your elevator pitch? 2-3 sentences</span>
+
+1.  <span>Think of any pro-housing construction advocacy related project, task or activity that uses a map. We want to make it easier and more effective with our better map.  </span>
+2.  <span>See our</span> <span class="c8">[mission statement document](https://docs.google.com/document/d/16bwxzntbViVqiRAKLXejsmG_ojmLyn4Vbos5lM6g1aQ/edit#heading=h.ty9xv5c3omlr)</span><span> for more info</span>
+
+<span></span>
+
+<span></span>
+
+### <a name="h.92yibl4nmvgb"></a><span>Is there a bigger “story”?</span>
+
+1.  <span>Yes.</span>
+2.  <span>There are several “bigger stories” depending on your perspective.  </span>
+3.  <span>We’d like to hear from you about what you feel makes a compelling “bigger story”.  We invite you to</span> <span class="c8">[fill out our online form](https://docs.google.com/forms/d/1YqcmP77TuKILTs3nnAo05y3WuyQSqeBRbT4TDPhv0us/viewform)</span><span> where you can tell us about yourself and the “bigger story” that you want to hear.  The only requirement is that your bigger story must support housing construction advocacy and you must include the use of a map in the story somewhere.</span>
+
+<span></span>
+
+<span></span>
+
+## <a name="h.hd8nkwqmn9n6"></a><span> Random thoughts related to this document. . .</span>
+
+* * *
+
+<span class="c13"></span>
+
+<span class="c13"></span>
+
+<span class="c13">Written By __TypeYourNameHere__:</span>
+
+<span>Yadda Yae Shabbi Shab,   
+write something here,   
+it’s up for grabs.  </span>
+
+<span></span>
+
+<span></span>
+
+## <a name="h.ntickt8lcl1a"></a><span class="c18"> Credit for work on this document. . .</span>
+
+* * *
+
+<span></span>
+
+<span class="c21 c13">Steve Whetstone:</span><span class="c21"> Created initial document wrote the majority of the unsigned content.</span>
+
+* * *
+
+<span></span>
+
+<span class="c13">Add_your_name_here</span><span>:</span><span class="c16"> one sentence for each contribution so we know who to</span> <span>thank and credit</span><span class="c16">.</span>
+
+## <a name="h.9zlwrdxnf1vs"></a>
+
+* * *
+
+## <a name="h.aj5nbhhrapl3"></a>
+
+## <a name="h.m5n5d0r133kz"></a><span class="c18"> Table of Contents. . .</span>
+
+<span class="c8">[Product Framework](#h.asqr4w6z5my6)</span>
+
+<span class="c8">[Introduction. . .](#h.xz5io3s9fx7c)</span>
+
+<span class="c8">[What’s the problem you’re solving?](#h.nxdj97lu5mxs)</span>
+
+<span class="c8">[Who's your main use case/user?](#h.1jckxv2j7u95)</span>
+
+<span class="c8">[What does your product do specifically? aka features](#h.ferxkzqqcfzg)</span>
+
+<span class="c8">[How does your product benefit the user?](#h.3kaf0wf5oylm)</span>
+
+<span class="c8">[What is your elevator pitch? 2-3 sentences](#h.i6bvwtq14yyz)</span>
+
+<span class="c8">[Is there a bigger “story”?](#h.92yibl4nmvgb)</span>
+
+<span class="c8">[Random thoughts related to this document. . .](#h.hd8nkwqmn9n6)</span>
+
+<span class="c8">[Credit for work on this document. . .](#h.ntickt8lcl1a)</span>
+
+<span class="c8">[Table of Contents. . .](#h.m5n5d0r133kz)</span>
+
+<span class="c8">[Related documents. . .](#h.fj75hb99lzeh)</span>
+
+<span></span>
+
+* * *
+
+<span></span>
+
+## <a name="h.fj75hb99lzeh"></a><span> Related documents. . .</span>
+
+<span>see the SFBrigade document titled “Officially Sponsored Projects ABOUT (draft)” for more info. This is one of the documents needed for getting officially sponsored and also a good idea for structuring our document folders or information architecture. W</span><span>e have a copy of the SFBrigade master we’ve marked up and edited for specefic to SF-in-progress matters.  </span>
+
+<span class="c8">[https://docs.google.com/document/d/1zY5UQLeqklJLJYtEzWdADmFii2oFnh1rFflNUD63W9M/edit](https://docs.google.com/document/d/1zY5UQLeqklJLJYtEzWdADmFii2oFnh1rFflNUD63W9M/edit)</span><span> </span>> Written with [StackEdit](https://stackedit.io/).
+
 
 Convert google docs to markdown formatting for github
 Written by: SteveWhetstone
