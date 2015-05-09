@@ -1,3 +1,7 @@
+See the google doc for a pretty looking product framework document. . .
+https://goo.gl/2ENL61
+
+
 Convert google docs to markdown formatting for github
 Written by: SteveWhetstone
 https://github.com/mangini/gdocs2md 
