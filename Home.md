@@ -3,10 +3,7 @@ Here you will find information about the project, our goals, approach, and our n
 
 ***
 
-see The onboarding google document system, which is great for newbies who don't use GIT. 
-
-here's the link to the onboarding google doc that has a lot of basic info for working on this project and links to our design and business documentation. . .
-[http://goo.gl/S3xVOg](http://goo.gl/S3xVOg)
+See The onboarding google document collection [[http://goo.gl/S3xVOg](http://goo.gl/S3xVOg](http://goo.gl/S3xVOg](http://goo.gl/S3xVOg)), which is great for newbies who need to orient and get the big picture from all the angles. If you like user stories and roadmaps, and mission statements then these are the primary sources. . .
 ***
 Also in our onboarding doc are descriptions for the most common docs and it has links to all our key docs such as team member profiles, user stories, mission statement, elevator pitches, governance philosophy, etc. .  Here's the basics.
 
