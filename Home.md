@@ -7,8 +7,8 @@ See The onboarding google document collection [[http://goo.gl/S3xVOg](http://goo
 ***
 Also in our onboarding doc are descriptions for the most common docs and it has links to all our key docs such as team member profiles, user stories, mission statement, elevator pitches, governance philosophy, etc. .  Here's the basics.
 
-**Github** is used for our code repository. You can find our repo at https://github.com/jmcelroy5/SF-in-Progress 
-Email Jessica, mcelroyjessica@gmail.com, our code leader for invite.
+**Github** is used for our code repository. You can find our repo at https://github.com/sfbrigade/San-Francisco-in-Progress
+Email Jessica, mcelroyjessica@gmail.com, our code leader for an invite.
 
 **Trello** is our preferred tool for project management and task delegation. 
 https://trello.com/b/oDtbukCH/sf-in-progress
