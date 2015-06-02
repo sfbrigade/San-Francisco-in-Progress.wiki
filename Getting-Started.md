@@ -18,4 +18,5 @@ We use Trello, Slack, and Google Drive to manage communications, tasks, and stor
 We expect context-appropriate regular attendance from our contributors. If you have missed two hack nights in a row and we have not heard from you, we will consider you off the project. We will send a confirmation email to make sure. Depending on the nature of your contribution, you may not need to attend every hack night, as long as you let us know. 
 
 
-##5) Ask questions (the team is your best resource)! San Francisco housing policy is incredibly complex, and there is always something to learn about the landscape.
+##5) Ask questions  
+The team is your best resource! San Francisco housing policy is incredibly complex, and there is always something to learn about the landscape.
